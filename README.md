@@ -123,7 +123,7 @@ npm run build
 |---|---|
 | Home | `https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/` |
 | About | `https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/about` |
-| Contact | `/https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/contact` |
+| Contact | `https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/contact` |
 
 ## 🚀 Deployment
 
