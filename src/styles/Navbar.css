@@ -1,0 +1,208 @@
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transform: translateZ(0);
+}
+
+.nav-container {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* BRAND */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--dark);
+  flex-shrink: 0;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  background: var(--secondary);
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  display: inline-block;
+  line-height: 1;
+}
+
+/* NAVIGATION LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links-inner {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-links a:not(.mobile-nav-cta) {
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-links a:not(.mobile-nav-cta):hover,
+.nav-links a:not(.mobile-nav-cta).active {
+  color: var(--primary);
+}
+
+.nav-links .mobile-nav-cta {
+  display: none;
+}
+
+/* APPOINTMENT BUTTON */
+.navbar .nav-cta {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* HAMBURGER BUTTON */
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: var(--secondary);
+  color: var(--primary);
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-toggle:hover {
+  background: #d8eee8;
+}
+
+.menu-toggle:focus-visible,
+.nav-links a:focus-visible,
+.brand:focus-visible,
+.navbar .nav-cta:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ================================
+   TABLET AND MOBILE
+================================ */
+@media (max-width: 820px) {
+  .nav-container {
+    min-height: 72px;
+    gap: 12px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .navbar .nav-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    display: none;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 14px 28px rgba(24, 59, 57, 0.08);
+  }
+
+  .nav-links.active {
+    display: block;
+  }
+
+  .nav-links-inner {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+    padding: 14px 0 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+
+  .nav-links a:not(.mobile-nav-cta) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    text-align: left;
+  }
+
+  .nav-links a:not(.mobile-nav-cta):hover,
+  .nav-links a:not(.mobile-nav-cta).active {
+    background: var(--secondary);
+    color: var(--primary);
+  }
+
+  .nav-links .mobile-nav-cta {
+    display: inline-flex;
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px 18px;
+    font-size: 15px;
+    color: var(--white);
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+  .brand {
+    font-size: 18px;
+    gap: 8px;
+  }
+
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+  }
+}
