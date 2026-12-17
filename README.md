@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PhysioCare — Physiotherapy & Rehabilitation Website
 
 A modern, responsive React website for a physiotherapy and rehabilitation center built with React, React Router, Vite, and Lucide icons.
@@ -30,3 +31,7 @@ npm run dev
 npm run lint
 npm run build
 ```
+=======
+# physiocare-website
+Responsive physiotherapy website built with React and Vite.
+>>>>>>> fe6b8a4994e02c04fee207da995187320414ce0b
