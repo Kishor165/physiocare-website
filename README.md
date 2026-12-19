@@ -117,7 +117,6 @@ npm run build
 | Contact | `https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/contact` |
 
 ## 🚀 Deployment
-
 The website is deployed using **Vercel**.
 
 **Live URL:** https://physiocare-rouge.vercel.app/
