@@ -34,7 +34,6 @@ A modern, responsive physiotherapy and rehabilitation website built using **Reac
 | Vercel | Website deployment |
 
 ## 📂 Project Structure
-
 ```text
 physiocare-website/
 │
