@@ -123,7 +123,6 @@ The website is deployed using **Vercel**.
 **Live URL:** https://physiocare-rouge.vercel.app/
 
 ## 📝 Project Information
-
 This project was developed as part of a Web Development Intern/Trainee assignment to demonstrate frontend development skills, reusable React components, responsive web design, routing and form validation.
 
 **Note:** Clinic details, team profiles and testimonials are illustrative demonstration content. The contact form currently performs client-side validation and does not send enquiries to a backend.
