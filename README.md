@@ -9,7 +9,6 @@ A modern, responsive physiotherapy and rehabilitation website built using **Reac
 ![PhysioCare Homepage](physiocare.png)
 
 ## ✨ Features
-
 - **Home Page:** Hero section, clinic introduction and appointment call-to-action.
 - **Services:** Six physiotherapy service cards.
 - **Treatment Approach:** Overview of treatment and rehabilitation methods.
