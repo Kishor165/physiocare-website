@@ -109,7 +109,6 @@ npm run build
 ```
 
 ## 📄 Website Pages
-
 | Page | Route |
 |---|---|
 | Home | `https://physiocare-git-main-kishor-kumars-projects-f9f558c3.vercel.app/` |
