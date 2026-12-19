@@ -94,7 +94,6 @@ npm run dev
 ```
 
 Open the local development URL displayed in your terminal, usually:
-
 ```text
 http://localhost:5173/
 ```
