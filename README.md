@@ -118,7 +118,6 @@ npm run build
 
 ## 🚀 Deployment
 The website is deployed using **Vercel**.
-
 **Live URL:** https://physiocare-rouge.vercel.app/
 
 ## 📝 Project Information
