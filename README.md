@@ -85,7 +85,6 @@ cd physiocare-website
 ```
 
 ### 3. Install dependencies
-
 ```bash
 npm install
 ```
