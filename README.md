@@ -6,7 +6,6 @@ A modern, responsive physiotherapy and rehabilitation website built using **Reac
 **GitHub Repository:** https://github.com/Kishor165/physiocare-website
 
 ## 🖥️ Homepage Preview
-
 ![PhysioCare Homepage](physiocare.png)
 
 ## ✨ Features
