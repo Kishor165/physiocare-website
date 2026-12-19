@@ -1,5 +1,4 @@
 # PhysioCare – Physiotherapy & Rehabilitation Website
-
 A modern, responsive physiotherapy and rehabilitation website built using **React.js, Vite and CSS**. The website provides information about physiotherapy services, treatment approaches, physiotherapists, facilities and appointment enquiries.
 
 ## 🌐 Live Demo
