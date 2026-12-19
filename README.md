@@ -22,7 +22,6 @@ A modern, responsive physiotherapy and rehabilitation website built using **Reac
 - **Navigation:** React Router-based navigation between pages.
 
 ## 🛠️ Technologies Used
-
 | Technology | Purpose |
 |---|---|
 | React.js | Frontend development |
