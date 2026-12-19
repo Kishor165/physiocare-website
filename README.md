@@ -79,7 +79,6 @@ git clone https://github.com/Kishor165/physiocare-website.git
 ```
 
 ### 2. Navigate to the project directory
-
 ```bash
 cd physiocare-website
 ```
